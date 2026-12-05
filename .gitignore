@@ -1,0 +1,5 @@
+/build/
+/.assimp-v6.0.6.tar.gz
+/*.bmp
+/.vs/
+/*.vcxproj.user

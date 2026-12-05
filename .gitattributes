@@ -1,0 +1,7 @@
+/third_party/** linguist-vendored
+/src/*.h linguist-language=C++
+/model.obj -text -whitespace linguist-detectable=false
+/model.tga binary linguist-detectable=false
+/*.sln linguist-detectable=false
+/*.vcxproj linguist-detectable=false
+/*.vcxproj.filters linguist-detectable=false

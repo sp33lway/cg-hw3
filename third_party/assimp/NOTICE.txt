@@ -1,0 +1,6 @@
+Assimp 6.0.6
+https://github.com/assimp/assimp/tree/v6.0.6
+
+The x64 DLL and import library were built from this release with Visual Studio
+2022 for OBJ import only. The license files in this directory come from the
+same release.
